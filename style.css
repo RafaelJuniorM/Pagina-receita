@@ -1,0 +1,59 @@
+:root {
+    line-height: 150%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("./assets/bg-image.jpg");
+    background-size: cover;
+    background-color: #573824
+    
+}
+
+#page {
+    width: 800px;
+    margin: 48px auto ;
+    padding: 32px;
+    background-color: #F0E8C2;
+    border-radius: 16px;
+}
+
+img {
+    border-radius: 16px;
+}
+
+main {
+    padding: 24px;
+}
+
+section + section {
+    margin-top: 24px;
+}
+
+#about p + p {
+    margin-top: 12px;
+}
+
+h1 {
+    line-height: 140%;
+    font-size: 40px;
+    
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h1,h2 {
+    color: #291b1a;
+    margin-bottom: 4px;
+}
+
+ul {
+    padding-left: 24px;
+}
